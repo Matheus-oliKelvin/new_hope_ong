@@ -4,7 +4,7 @@ Hospedado em : https://matheus-olikelvin.github.io/new_hope_ong/
 
 Novas Funcionalidades :
 
--Modificação no botão de doar "200" para "outro valor":
+- Modificação no botão de doar "200" para "outro valor":
     * com Js ao selecionar essa opção vai aparecer um input para digitar o valor que deseja doar
     * além disso, depedendo da quantidade digitada o texto vai mudar e a cor do texto também
 
