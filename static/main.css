@@ -83,7 +83,7 @@ nav{
 
 .banner{
    background: linear-gradient( rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.75) 100%), 
-              url('/static/img/banner_palestina.png');
+              url('img/banner_palestina.png');
    
     background-repeat: no-repeat;
     background-position: center center;
@@ -492,6 +492,34 @@ nav{
 
 }
 
+.campo_valor_personalizado{
+    width: 100%;
+    margin-left: 2rem;
+    padding-top: 10px;
+    color: var(--cor-botao);
+    font-family: var(--fonte_subtitulo_botao);
+
+     input{
+        height: auto;
+        padding-left: 4px;
+        font-family: var(--fonte_texto);
+        font-size: var(--texto_pequeno);
+        border: 2px solid var(--cor-botao);
+        border-radius: 4px;
+     }
+}
+
+.resumo_doacao{
+    width: 50%;
+    margin: 0 auto;
+    padding-top: 10px;
+    color: var(--cor-botao);
+
+    
+    font-family: var(--fonte_texto);
+    font-size: var(--texto_pequeno);
+}
+
 
 
 
@@ -616,7 +644,7 @@ footer{
     .banner{
  
         background: linear-gradient( rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.75) 100%), 
-                url('/static/img/banner_vertical.png');
+                url('img/banner_vertical.png');
     
         background-repeat: no-repeat;
         background-position: center center;
